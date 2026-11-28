@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "notes": "Police NewThings City v1.0.0\n\n• ระบบอัพเดทอัตโนมัติ — ตรวจเวอร์ชันใหม่เมื่อเปิดแอป ดาวน์โหลดและติดตั้งในแอปได้เลย\n• ปุ่มเช็คอัพเดทในแถบหัวข้อ พร้อมสถานะดาวน์โหลดเป็นเปอร์เซ็นต์\n• ไฟล์อัพเดทผ่านการเซ็นดิจิทัลเพื่อความปลอดภัย\n• ปรับปรุงเสถียรภาพและแก้ไขข้อผิดพลาดเล็กน้อย",
-  "pub_date": "2026-11-28T14:38:38.488Z",
+  "version": "1.0.1",
+  "notes": "Police NewThings City v1.0.1\n\n• เครื่องคำนวณคดี — เลือกคดีจากฐานข้อมูลกฎหมาย รวมค่าปรับ/จำคุกอัตโนมัติ\n• คดียอดฮิต — บันทึกชุดคดีที่ใช้บ่อย กดครั้งเดียวใส่ทั้งชุด\n• คดีเงินแดง — กรอกจำนวนเงิน คิดค่าปรับและเวลาจำคุกอัตโนมัติ\n• มอบตัว — ลดค่าปรับ/จำคุกครึ่งหนึ่งเฉพาะคดี พรบ.คอมพิวเตอร์\n• คัดลอกยอดได้ 3 แบบ: ชื่อ / ค่าปรับ / จำคุก\n• UI ใหม่โทนเรียบบาง พื้นหลังเข้ม\n• ระบบอัพเดทอัตโนมัติ (มีเฉพาะ PC)",
+  "pub_date": "2026-11-28T19:05:29.000Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQ2lIbjdmdmpEMkVGM09XWFNUdjRMbkZNTzdvU0QvYkQ3dzQwbVdrSEUvV25NdmdTSUhPTktEbHVhaVdzemplL1dWTGtTK3JScG1xR2hFRWswMUZoMVlPUmFzZ0FOcHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc2NzA4CWZpbGU6UG9saWNlIE5ld1RoaW5ncyBDaXR5XzEuMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMAo2NXBMVzRLY24wbjlVWnlWTzQ4T295OFhJRFNTVXNtS0tWTHRHRysvb20zTERBbG5QMTN1TmdvSUx5Z3lDdGRTMU1Ocys5VzVnZlR4OU1ReXNiaDNDQT09Cg==",
-      "url": "https://github.com/SukonDev/newthings-police/releases/download/V1.0.0/Police.NewThings.City_1.0.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQ2lIbjdmdmpEMkNrUllHVTlXWGNlbVZIeERvclMrMDdSUURqVFNEQlVjd2o0cUk1QjNMNzZpaTJ6TUMrUTRpVmlVSUh4RDBrQzhQYUZkUVZXV002M2h4NVQ3SVM1UmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkyNjg1CWZpbGU6UG9saWNlIE5ld1RoaW5ncyBDaXR5XzEuMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMQp6TGpRdVJJaU9aTkdSWDkwRENMQ1BGSDhtbm12UGFCczgrWGxhbUpuUkN5VWF3b2pUZFNnbk1LangvZ2plVUpwZndEOFhEYklkUHdvUGtJZXFRNnpCQT09Cg==",
+      "url": "https://github.com/SukonDev/newthings-police/releases/download/V1.0.1/Police.NewThings.City_1.0.1_x64-setup.exe"
     }
   }
 }
