@@ -1,11 +1,11 @@
 {
   "version": "1.0.0",
-  "notes": "Police NewThings City v1.0.0",
-  "pub_date": "2026-11-28T12:00:00.000Z",
+  "notes": "Police NewThings City v1.0.0\n\n• ระบบอัพเดทอัตโนมัติ — ตรวจเวอร์ชันใหม่เมื่อเปิดแอป ดาวน์โหลดและติดตั้งในแอปได้เลย\n• ปุ่มเช็คอัพเดทในแถบหัวข้อ พร้อมสถานะดาวน์โหลดเป็นเปอร์เซ็นต์\n• ไฟล์อัพเดทผ่านการเซ็นดิจิทัลเพื่อความปลอดภัย\n• ปรับปรุงเสถียรภาพและแก้ไขข้อผิดพลาดเล็กน้อย",
+  "pub_date": "2026-11-28T14:38:38.488Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "อัพเดท ให้รองรับ ระบบอัพเดท",
-      "url": "https://github.com/SukonDev/REPO/releases/download/v0.1.0/Police%20NewThings%20City_1.0.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQ2lIbjdmdmpEMkVGM09XWFNUdjRMbkZNTzdvU0QvYkQ3dzQwbVdrSEUvV25NdmdTSUhPTktEbHVhaVdzemplL1dWTGtTK3JScG1xR2hFRWswMUZoMVlPUmFzZ0FOcHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc2NzA4CWZpbGU6UG9saWNlIE5ld1RoaW5ncyBDaXR5XzEuMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMAo2NXBMVzRLY24wbjlVWnlWTzQ4T295OFhJRFNTVXNtS0tWTHRHRysvb20zTERBbG5QMTN1TmdvSUx5Z3lDdGRTMU1Ocys5VzVnZlR4OU1ReXNiaDNDQT09Cg==",
+      "url": "https://github.com/SukonDev/newthings-police/releases/download/v1.0.0/Police%20NewThings%20City_1.0.0_x64-setup.exe"
     }
   }
 }
